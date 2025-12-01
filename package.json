@@ -1,0 +1,17 @@
+{
+  "name": "playwright-amaysim-demo",
+  "version": "1.0.0",
+  "description": "Playwright automation demo - verification of failed credit card payment error message",
+  "main": "index.js",
+  "directories": {
+    "test": "tests"
+  },
+  "scripts": {},
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "@playwright/test": "^1.57.0",
+    "@types/node": "^24.10.1"
+  }
+}
