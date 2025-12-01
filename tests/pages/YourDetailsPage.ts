@@ -44,7 +44,10 @@ export class YourDetailsPage {
   }
 
   async acceptTerms() {
-    await this.page.locator('label:has(input[name="acceptTermsAndConditions"])').click({ force: true });
+    await this.page
+      .locator('input[name="acceptTermsAndConditions"]')
+      .locator('..') // parent div that handles clicks
+      .click({ force: true });
   }
 
   async clickPayNow() {
